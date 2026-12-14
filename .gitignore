@@ -12,3 +12,7 @@ skills-lock.json
 
 # No es necesario para el proyecto
 tests/__init__.py
+
+# Guía e informe de la práctica académica (no son parte del proyecto ComposeVerify)
+APE-06-GUIA.txt
+docs/informe_APE06.md
