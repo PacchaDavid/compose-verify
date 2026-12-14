@@ -2,5 +2,13 @@
 .pytest_cache/
 .agents/
 .junie/
+.schemathesis/
 __pycache__/
 *.log
+
+# Configuración de entorno (no es parte del proyecto)
+opencode.jsonc
+skills-lock.json
+
+# No es necesario para el proyecto
+tests/__init__.py
