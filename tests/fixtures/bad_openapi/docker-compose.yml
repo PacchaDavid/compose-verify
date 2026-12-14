@@ -1,0 +1,5 @@
+services:
+  api:
+    image: nginx:alpine
+    ports:
+      - "3000:80"

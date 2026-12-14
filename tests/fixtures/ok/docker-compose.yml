@@ -1,0 +1,16 @@
+services:
+  api:
+    build: ../apps/testapp
+    ports:
+      - "3000:8000"
+    environment:
+      INVENTORY_URL: "http://inventory:8080"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 3
+  inventory:
+    image: nginx:alpine
+    ports:
+      - "3001:80"
